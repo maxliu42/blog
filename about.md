@@ -3,6 +3,6 @@ layout: about
 title: About
 ---
 
-## About This Log
+## About
 
-Welcome to my music listening log! Logs are posted every Tuesday.
+Welcome to my personal blog! Right now I'm reading the Divine Comedy, one canto a day.
